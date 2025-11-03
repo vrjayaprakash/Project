@@ -1,0 +1,1 @@
+import speech_recognition timedelta A duration expressing the difference between two ()
